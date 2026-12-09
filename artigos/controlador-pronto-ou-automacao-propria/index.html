@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controlador pronto ou automação própria? · Estufa Lógica</title>
+<meta name="description" content="Timer, controlador pronto ou automação própria com Home Assistant: o que cada caminho faz bem, onde esbarra e como escolher o certo para a sua estufa.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Controlador pronto ou automação própria?">
+<meta property="og:description" content="Os três caminhos para automatizar uma estufa, o que cada um faz bem e a pergunta que quase ninguém faz: e se a internet cair?">
+<meta property="og:image" content="https://estufalogica.com/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<style>
+.artigo ol li,.artigo ul li{margin:6px 0}
+.artigo .fontes li{font-size:15px;color:var(--musgo)}
+.tabela{overflow-x:auto;margin:20px 0}
+.tabela table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+.tabela th,.tabela td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--nevoa)}
+.tabela th{font-weight:700;color:var(--musgo)}
+.ok{color:var(--folha);font-weight:700}
+.nao{color:#B5541C;font-weight:700}
+@media (prefers-color-scheme: dark){.nao{color:#F0A93B}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="marca" href="/"><img src="/logo.svg" alt=""><span>Estufa Lógica</span></a>
+    <nav aria-label="Principal">
+      <a href="/artigos/">Artigos</a>
+      <a href="/#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="artigo">
+      <h1>Controlador pronto ou automação própria?</h1>
+      <p class="meta"><time datetime="2026-12-09">9 de dezembro de 2026</time> · 7 min de leitura</p>
+      <p class="resumo">Chega uma hora em que timer e termômetro não dão conta. Aí aparece a dúvida: comprar um controlador pronto ou montar a própria automação? Não existe resposta única. Existe a certa para a sua estufa, e ela depende de poucas perguntas.</p>
+
+      <h2>Os três caminhos</h2>
+      <ol>
+        <li><strong>Timer e termostato.</strong> Um timer para a luz, um termostato ou controlador de umidade em cada aparelho. Barato e simples, mas cada equipamento decide sozinho, sem saber o que os outros estão fazendo.</li>
+        <li><strong>Controlador pronto.</strong> Uma caixa ou um app da mesma marca que controla luz, exaustor e às vezes umidade, com sensor incluído. Liga e funciona.</li>
+        <li><strong>Automação própria.</strong> Um sistema como o Home Assistant rodando num computador pequeno dentro de casa, com sensores e tomadas inteligentes de qualquer marca, e regras escritas para a sua estufa.</li>
+      </ol>
+
+      <h2>Lado a lado</h2>
+      <div class="tabela">
+        <table>
+          <thead><tr><th></th><th>Timer e termostato</th><th>Controlador pronto</th><th>Automação própria</th></tr></thead>
+          <tbody>
+            <tr><td>Começar a usar</td><td>Minutos</td><td>Uma tarde</td><td>Dias a semanas, ou com ajuda</td></tr>
+            <tr><td>Equipamentos</td><td>Qualquer um, cada um no seu</td><td>Melhor com os da mesma marca</td><td>Qualquer marca, todos conversando</td></tr>
+            <tr><td>Regras</td><td>Liga e desliga por horário ou por um valor</td><td>As que o fabricante oferece</td><td>As que você precisar, inclusive pelo VPD</td></tr>
+            <tr><td>Histórico e gráficos</td><td>Não</td><td>Em geral sim, no app</td><td>Sim, guardado em casa</td></tr>
+            <tr><td>Avisos no celular</td><td>Não</td><td>Em geral sim</td><td>Sim, os que você definir</td></tr>
+            <tr><td>Sem internet</td><td>Funciona</td><td>Depende do modelo</td><td>Funciona, se os aparelhos forem locais</td></tr>
+            <tr><td>Quando algo quebra</td><td>Troca a peça</td><td>Depende do fabricante e da peça</td><td>Troca a peça; o sistema continua</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Quando o controlador pronto é a melhor escolha</h2>
+      <p>Sendo honesto: para muita gente, ele resolve. Vale a pena quando:</p>
+      <ul>
+        <li>É a primeira estufa e você quer ligar e esquecer;</li>
+        <li>Os equipamentos são todos da mesma marca do controlador, ou você vai comprar tudo junto;</li>
+        <li>Controlar luz e exaustor por temperatura e umidade já basta;</li>
+        <li>Você não quer mexer em configuração nenhuma.</li>
+      </ul>
+      <p>O limite aparece quando a estufa cresce: um desumidificador de outra marca, um ar-condicionado com controle remoto, uma bomba de rega. Cada um vem com seu app, e eles não conversam. É o problema do "um timer e um app para cada coisa", só que mais caro.</p>
+
+      <h2>Quando a automação própria compensa</h2>
+      <ul>
+        <li><strong>Equipamentos de marcas diferentes</strong> precisam trabalhar juntos: o exaustor sabe o que o desumidificador está fazendo, e a luz sabe a temperatura.</li>
+        <li><strong>Regras que não vêm de fábrica:</strong> controlar pelo VPD em vez de só pela umidade, reduzir a luz quando a estufa passa do limite de calor, regar só quando o substrato secou.</li>
+        <li><strong>Histórico de tudo</strong>, para saber o que aconteceu de madrugada.</li>
+        <li><strong>Avisos de falha:</strong> bomba que não desligou, exaustor que parou, sensor que sumiu.</li>
+        <li><strong>Sem depender da nuvem</strong> de nenhum fabricante.</li>
+      </ul>
+      <p>O preço é o tempo de montar e ajustar. Por isso a automação própria rende mais em quem já cultiva há algum tempo e sabe o que quer controlar.</p>
+
+      <h2>A pergunta que quase ninguém faz: e se a internet cair?</h2>
+      <p>Muitos aparelhos "inteligentes" guardam a agenda e as regras no servidor do fabricante. Se a internet de casa cai, ou se o servidor do fabricante sai do ar, eles param de obedecer. Isso não é teoria: quando um grande serviço de nuvem caiu em outubro de 2025, muitos aparelhos de casa inteligente deixaram de funcionar por horas.</p>
+      <p>Na nossa estufa de teste, a internet caiu durante uma noite inteira. O resultado:</p>
+      <div class="tabela">
+        <table>
+          <thead><tr><th>O quê</th><th>Sem internet</th><th>Por quê</th></tr></thead>
+          <tbody>
+            <tr><td>Automação do exaustor e do desumidificador</td><td class="ok">Continuou</td><td>Roda no Home Assistant, dentro de casa</td></tr>
+            <tr><td>App de controle na rede de casa</td><td class="ok">Continuou</td><td>Acesso local</td></tr>
+            <tr><td>Tomada da luz com agenda no app do fabricante</td><td class="nao">Parou</td><td>A agenda ficava na nuvem; a luz teve de ser desligada à mão</td></tr>
+            <tr><td>Assistente de voz</td><td class="nao">Parou</td><td>Entende o comando na nuvem</td></tr>
+            <tr><td>Acesso de fora de casa</td><td class="nao">Parou</td><td>Precisa de internet para chegar até a casa</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>No dia seguinte, a tomada da luz passou a ser controlada pelo Home Assistant, pela rede local, com um temporizador de segurança na própria tomada. Hoje a luz segue o horário mesmo sem internet.</p>
+      <p>Na hora de escolher, seja controlador pronto ou automação própria, pergunte: <strong>o que continua funcionando com a internet fora?</strong> Luz, exaustor e rega precisam estar nessa lista.</p>
+
+      <h2>Como decidir em 4 perguntas</h2>
+      <ol>
+        <li><strong>Quantas marcas de equipamento você tem ou vai ter?</strong> Uma: o controlador pronto vai bem. Várias: a automação própria junta todas.</li>
+        <li><strong>Liga e desliga por temperatura e umidade basta?</strong> Se você quer controlar pelo VPD, reduzir a luz no calor ou regar por sensor, o controlador pronto costuma limitar.</li>
+        <li><strong>O que acontece com a internet fora?</strong> Teste antes de confiar: desligue a internet do roteador por uma hora e veja o que para.</li>
+        <li><strong>Você quer montar ou quer pronto?</strong> Se não tem tempo nem vontade, existe o meio-termo: alguém monta a automação para você, e você só usa.</li>
+      </ol>
+
+      <h2>Resumo</h2>
+      <ol>
+        <li>Timer e termostato resolvem o começo, mas cada aparelho decide sozinho.</li>
+        <li>O controlador pronto é ótimo quando tudo é da mesma marca e o básico basta.</li>
+        <li>A automação própria junta marcas diferentes, permite regras sob medida e guarda o histórico em casa.</li>
+        <li>Em qualquer caminho, confira o que funciona sem internet.</li>
+      </ol>
+
+      <h2>Fontes</h2>
+      <ul class="fontes">
+        <li>Home Assistant roda no seu próprio hardware e continua funcionando sem internet, desde que os aparelhos sejam locais: <a href="https://www.home-assistant.io/faq/works-without-internet/">Home Assistant (FAQ)</a></li>
+        <li>Queda de um grande serviço de nuvem em outubro de 2025 deixou aparelhos de casa inteligente sem funcionar: <a href="https://www.theregister.com/2025/10/21/aws_outage_aftermath">The Register</a></li>
+        <li>Tabela da queda de internet: registro próprio da estufa de teste</li>
+      </ul>
+
+      <div class="chamada">
+        <p>Quer saber qual caminho faz sentido para a sua estufa? Escreva para <a href="mailto:estufalogica@gmail.com">estufalogica@gmail.com</a> com fotos dos equipamentos que você já tem.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>Estufa Lógica · <a href="/artigos/">todos os artigos</a></footer>
+</div>
+</body>
+</html>
