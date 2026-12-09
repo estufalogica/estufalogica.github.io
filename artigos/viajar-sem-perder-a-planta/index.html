@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vai viajar nas festas? O que automatizar para não voltar com a planta morta · Estufa Lógica</title>
+<meta name="description" content="O que dá errado numa estufa indoor quando ninguém está em casa, o que automatizar primeiro (água, clima, luz e alertas) e como testar tudo antes de sair.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Vai viajar nas festas? O que automatizar para não voltar com a planta morta">
+<meta property="og:description" content="Água, clima, luz e alertas: o que automatizar na estufa antes de viajar, e como testar antes de sair.">
+<meta property="og:image" content="https://estufalogica.com/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<style>
+.artigo ol li,.artigo ul li{margin:6px 0}
+.artigo .fontes li{font-size:15px;color:var(--musgo)}
+.tabela{overflow-x:auto;margin:20px 0}
+.tabela table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+.tabela th,.tabela td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--nevoa)}
+.tabela th{font-weight:700;color:var(--musgo)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="marca" href="/"><img src="/logo.svg" alt=""><span>Estufa Lógica</span></a>
+    <nav aria-label="Principal">
+      <a href="/artigos/">Artigos</a>
+      <a href="/#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="artigo">
+      <h1>Vai viajar nas festas? O que automatizar para não voltar com a planta morta</h1>
+      <p class="meta"><time datetime="2026-12-09">9 de dezembro de 2026</time> · 6 min de leitura</p>
+      <p class="resumo">Viajar é um dos momentos mais arriscados para quem cultiva em ambiente fechado. Quase sempre a solução é pedir para um amigo passar lá, e quase sempre algo escapa. Dá para deixar a estufa bem mais segura com um pouco de automação, desde que ela seja testada antes de você sair.</p>
+
+      <h2>O que dá errado quando ninguém está em casa</h2>
+      <ul>
+        <li><strong>A água acaba.</strong> No calor a planta bebe mais, e no fim do ciclo uma planta grande pode passar de um litro por dia. O reservatório que durava uma semana dura três dias.</li>
+        <li><strong>Um equipamento para.</strong> Exaustor que trava, bomba que queima ou fica ligada sem parar, painel de LED que apaga no meio do ciclo. Sozinho, ninguém percebe.</li>
+        <li><strong>A luz sai do horário.</strong> Uma queda de energia atrasa o timer mecânico, e a planta passa a receber luz na hora errada ou horas a mais de escuro.</li>
+        <li><strong>O clima foge.</strong> Uma semana mais quente lá fora e a estufa passa dias acima de 30 °C, com a umidade subindo à noite.</li>
+        <li><strong>A água vaza.</strong> Uma mangueira que solta ou um reservatório que transborda molha o chão, e às vezes os equipamentos.</li>
+      </ul>
+      <p>Quem cuida no seu lugar costuma regar e olhar a planta. O que escapa é o que não se vê numa visita rápida: o pico de calor da tarde, a luz que acendeu fora de hora, a bomba que parou na terça.</p>
+
+      <h2>Antes de qualquer automação: o básico</h2>
+      <ol>
+        <li><strong>Não mude nada na véspera.</strong> Troca de vaso, poda forte, fertilizante novo e regulagem de equipamento ficam para antes ou para a volta. Planta estressada e sistema recém-mexido são a pior combinação para uma viagem.</li>
+        <li><strong>Teste tudo no automático enquanto ainda está em casa.</strong> Deixe a estufa por dois ou três dias como ela vai ficar na viagem, sem mexer. Se algo falhar, você ainda está lá para corrigir.</li>
+        <li><strong>Reserve água de sobra.</strong> Calcule o consumo dos últimos dias e deixe pelo menos o dobro do que a viagem pede.</li>
+        <li><strong>Combine um plano B.</strong> Alguém de confiança com a chave e instruções simples: o que fazer se chegar um aviso de reservatório vazio ou de calor.</li>
+      </ol>
+
+      <h2>O que automatizar, em ordem de prioridade</h2>
+
+      <h3>1. Água</h3>
+      <p>É a falha que mata mais rápido. O mínimo é um reservatório com bomba e rega por volume fixo. O melhor é a rega por necessidade: um sensor de umidade do substrato libera a rega quando o vaso seca, em vez de seguir o calendário. Some a isso um sensor de nível no reservatório, que avisa antes de acabar, e um tempo máximo de funcionamento na tomada da bomba, para ela nunca ficar ligada sem parar.</p>
+
+      <h3>2. Clima</h3>
+      <p>Exaustor e desumidificador acionados pela condição real do ar (temperatura, umidade ou VPD), e não por timer. Num dia mais quente, o exaustor acelera sozinho. Numa noite úmida, o desumidificador entra. É o que segura a estufa quando a semana muda e ninguém está lá para ajustar.</p>
+
+      <h3>3. Luz</h3>
+      <p>Fotoperíodo controlado por um sistema que sabe que horas são. Depois de uma queda de energia, ele volta ao estado certo para aquele horário, em vez de recomeçar do zero como um timer mecânico.</p>
+
+      <h3>4. Alertas no celular</h3>
+      <p>Automação sem aviso é um risco escondido. Os alertas que mais fazem diferença:</p>
+      <div class="tabela">
+        <table>
+          <thead><tr><th>Alerta</th><th>Como o sistema sabe</th><th>O que você faz</th></tr></thead>
+          <tbody>
+            <tr><td>Estufa acima do limite de temperatura</td><td>Sensor de temperatura e umidade</td><td>Confere o exaustor de longe; se preciso, aciona o plano B</td></tr>
+            <tr><td>Exaustor parado</td><td>Tomada inteligente que mede consumo: ligado e sem consumo é falha</td><td>Plano B troca ou religa</td></tr>
+            <tr><td>Luz apagada no horário de luz</td><td>Consumo da tomada do painel</td><td>Plano B confere o painel e o disjuntor</td></tr>
+            <tr><td>Reservatório baixo</td><td>Sensor de nível</td><td>Plano B completa a água</td></tr>
+            <tr><td>Vazamento</td><td>Sensor de vazamento no chão</td><td>O sistema corta a bomba; o plano B seca e confere</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>5. Acesso remoto e histórico</h3>
+      <p>Ver os números de longe, com segurança, e olhar o histórico das últimas horas para saber se um alerta foi um pico isolado ou um problema que está crescendo. Uma câmera simples ajuda a conferir a planta, mas vem depois de tudo o que está acima.</p>
+
+      <h2>Teste os alertas de propósito</h2>
+      <p>Um alerta que nunca chegou não está provado. Antes de viajar, simule: desligue o exaustor da tomada por alguns minutos, tire o sensor de nível da água, molhe o sensor de vazamento. O aviso tem que chegar no celular. Se não chegar com você em casa, não vai chegar durante a viagem.</p>
+
+      <h2>Onde a automação entra</h2>
+      <p>Tudo isso dá para montar com sensores e tomadas inteligentes acessíveis, controlados por um sistema que roda dentro de casa, como o Home Assistant. A vantagem para quem viaja é dupla: ele continua funcionando mesmo se a internet cair, e cada equipamento conversa com os outros. O vazamento desliga a bomba; o calor acelera o exaustor; a falta de consumo vira aviso.</p>
+
+      <h2>Checklist antes de sair</h2>
+      <ol>
+        <li>Dois ou três dias no automático, sem mexer em nada.</li>
+        <li>Reservatório cheio, com pelo menos o dobro da água da viagem, e alerta de nível testado.</li>
+        <li>Alerta de temperatura e de equipamento parado chegando no celular.</li>
+        <li>Luz conferida depois de uma queda de energia simulada.</li>
+        <li>Alguém de confiança com a chave e as instruções.</li>
+      </ol>
+
+      <h2>Fontes</h2>
+      <ul class="fontes">
+        <li>Testar o sistema de rega alguns dias antes de viajar: <a href="https://vivosun.com/growing_guide/keep-plants-alive-on-vacation/">Vivosun</a></li>
+        <li>Rega profunda antes de sair e reservatórios de autorrega: <a href="https://gardeningsolutions.ifas.ufl.edu/design/outdoor-living/vacation-plant-care/">University of Florida, IFAS</a></li>
+        <li>Consumo de água e falhas comuns: experiência própria de cultivo e registros de sensores no Home Assistant</li>
+      </ul>
+
+      <div class="chamada">
+        <p>Quer deixar a sua estufa pronta para viajar? Escreva para <a href="mailto:estufalogica@gmail.com">estufalogica@gmail.com</a> com fotos dos equipamentos que você já tem.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>Estufa Lógica · <a href="/artigos/">todos os artigos</a></footer>
+</div>
+</body>
+</html>
