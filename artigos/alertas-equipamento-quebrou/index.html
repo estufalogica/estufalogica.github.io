@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipamento quebrou e ninguém viu: os alertas que salvam a colheita · Estufa Lógica</title>
+<meta name="description" content="Exaustor parado, bomba ligada, luz fora do horário, sensor travado: as falhas que ninguém vê na estufa e os alertas no celular que pegam cada uma a tempo.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="Equipamento quebrou e ninguém viu: os alertas que salvam a colheita">
+<meta property="og:description" content="As falhas que ninguém vê na estufa e os alertas no celular que pegam cada uma a tempo.">
+<meta property="og:image" content="https://estufalogica.com/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<style>
+.artigo ol li,.artigo ul li{margin:6px 0}
+.artigo .fontes li{font-size:15px;color:var(--musgo)}
+.tabela{overflow-x:auto;margin:20px 0}
+.tabela table{border-collapse:collapse;width:100%;min-width:520px;font-size:15px}
+.tabela th,.tabela td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--nevoa)}
+.tabela th{font-weight:700;color:var(--musgo)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="marca" href="/"><img src="/logo.svg" alt=""><span>Estufa Lógica</span></a>
+    <nav aria-label="Principal">
+      <a href="/artigos/">Artigos</a>
+      <a href="/#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="artigo">
+      <h1>Equipamento quebrou e ninguém viu: os alertas que salvam a colheita</h1>
+      <p class="meta"><time datetime="2026-12-09">9 de dezembro de 2026</time> · 6 min de leitura</p>
+      <p class="resumo">A falha mais cara numa estufa não é a que acontece. É a que ninguém vê. O exaustor não avisa que parou, a bomba não avisa que ficou ligada, o sensor não avisa que travou. Quem avisa é o alerta, se ele existir e se funcionar.</p>
+
+      <h2>O que costuma quebrar</h2>
+      <ul>
+        <li><strong>Exaustor:</strong> motor que trava, capacitor que queima, tomada que solta com a vibração. Sem troca de ar, a estufa esquenta e a umidade sobe em poucas horas.</li>
+        <li><strong>Bomba de rega:</strong> queima e a planta passa sede, ou fica ligada e o vaso vira piscina.</li>
+        <li><strong>Luz:</strong> driver que queima no meio da floração, ou timer que perde o horário depois de uma queda de energia e acende no período escuro.</li>
+        <li><strong>Desumidificador:</strong> reservatório cheio, e ele simplesmente para.</li>
+        <li><strong>Sensor:</strong> pilha acaba, sinal cai, a leitura congela.</li>
+      </ul>
+
+      <h2>Dois tipos de falha: a que para e a que mente</h2>
+      <p>A primeira é fácil de entender: o aparelho para. A segunda é mais traiçoeira: o aparelho ou o sensor continua mostrando um número, só que o número está errado. Um controle que manda ligar o exaustor não sabe, sozinho, se o motor está girando de verdade.</p>
+      <p>Na nossa estufa de teste aconteceu o segundo tipo. A medição de consumo do exaustor travou em zero e ficou assim por cerca de uma semana, sem nenhum aviso de erro na tela. Se o motor tivesse parado nesse período, ninguém teria visto. Daí nasceu o alerta "ligado sem consumo": se o exaustor está ligado e o consumo fica perto de zero por alguns minutos, chega um aviso no celular. Ele pega as duas coisas, motor parado e medição travada.</p>
+      <p>Outro caso real: o sensor de umidade do substrato tinha um alarme próprio de "seco". O substrato ficou abaixo do limite por horas, e o alarme nunca disparou. Só descobrimos porque comparamos com o histórico. Lição: <strong>alerta que nunca foi testado não é alerta.</strong></p>
+
+      <h2>Os alertas que fazem diferença</h2>
+      <div class="tabela">
+        <table>
+          <thead><tr><th>Alerta</th><th>Quando avisar</th><th>O que ele salva</th></tr></thead>
+          <tbody>
+            <tr><td>Estufa quente demais</td><td>Temperatura acima do limite por alguns minutos</td><td>Exaustor ou ar parado, calor fora do normal</td></tr>
+            <tr><td>Umidade alta no escuro</td><td>Umidade acima de ~80% por uma hora</td><td>Desumidificador cheio ou parado; risco de mofo</td></tr>
+            <tr><td>Exaustor ligado sem consumo</td><td>Ligado e consumindo quase nada por alguns minutos</td><td>Motor travado, fio solto, medição travada</td></tr>
+            <tr><td>Luz fora do horário</td><td>Consumo da luz no período escuro, ou sem consumo no período de luz</td><td>Timer perdido, driver queimado</td></tr>
+            <tr><td>Bomba ligada demais</td><td>Bomba ligada além do tempo máximo</td><td>Enchente; e corta a bomba sozinho</td></tr>
+            <tr><td>Reservatório baixo</td><td>Nível abaixo do mínimo</td><td>Bomba rodando a seco, planta sem água</td></tr>
+            <tr><td>Sensor sem notícia</td><td>Nenhuma leitura há horas</td><td>Pilha, sinal, sensor travado</td></tr>
+            <tr><td>Sistema fora do ar</td><td>O sistema parou de dar sinal de vida</td><td>Queda de energia ou do próprio controlador</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Repare que vários dependem de <strong>medir consumo</strong>. Uma tomada inteligente com medição é o sensor de falha mais barato que existe: ela diz se o aparelho está trabalhando, não só se está ligado.</p>
+      <p>O último da lista tem um detalhe: o sistema não consegue avisar que ele mesmo caiu. Para isso existe o "vigia externo", um serviço que espera um sinal de vida a cada poucos minutos e avisa quando ele para de chegar.</p>
+
+      <h2>Como fazer um alerta que funciona</h2>
+      <ol>
+        <li><strong>Só o que exige ação.</strong> Se o celular apita toda hora, você passa a ignorar. Troca normal de velocidade do exaustor não é alerta.</li>
+        <li><strong>Confirme antes de avisar.</strong> Espere alguns minutos com a condição valendo. Um pico de um segundo não é falha.</li>
+        <li><strong>Diga o que fazer.</strong> "Exaustor sem consumo: veja se está girando" ajuda mais que "erro no exaustor".</li>
+        <li><strong>Fure o modo silencioso só no que é grave.</strong> No celular, dá para marcar avisos como urgentes, para chegarem mesmo com o "não perturbe" ligado.</li>
+        <li><strong>Teste de propósito.</strong> Desligue o exaustor, tire o sensor do lugar, simule. Se o aviso não chegar, você descobre hoje e não na colheita.</li>
+        <li><strong>Registre cada aviso.</strong> Se o sistema anotou que enviou e o celular não recebeu, o problema é a entrega, não a regra.</li>
+      </ol>
+
+      <h2>Resumo</h2>
+      <ol>
+        <li>Equipamento não avisa que quebrou. Alerta avisa.</li>
+        <li>Cuidado com a falha que mente: sensor e medição travados parecem normais.</li>
+        <li>Medir consumo mostra se o aparelho está trabalhando, não só se está ligado.</li>
+        <li>Poucos alertas, confirmados, com instrução, e testados de propósito.</li>
+      </ol>
+
+      <h2>Fontes</h2>
+      <ul class="fontes">
+        <li>Sensores de temperatura e umidade como aviso antecipado de falhas de aquecimento e resfriamento, e alertas testados antes da época crítica: <a href="https://www.greenhousegrower.com/technology/how-smarter-heating-and-cooling-controls-reduce-greenhouse-risk/">Greenhouse Grower</a></li>
+        <li>Notificações críticas no celular, que chegam mesmo com o "não perturbe" ligado: <a href="https://companion.home-assistant.io/docs/notifications/critical-notifications">Home Assistant Companion</a></li>
+        <li>Casos da medição travada e do alarme do sensor que não disparou: registro próprio da estufa de teste</li>
+      </ul>
+
+      <div class="chamada">
+        <p>Quer saber quais alertas a sua estufa precisa? Escreva para <a href="mailto:estufalogica@gmail.com">estufalogica@gmail.com</a> com fotos dos equipamentos que você já tem.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>Estufa Lógica · <a href="/artigos/">todos os artigos</a></footer>
+</div>
+</body>
+</html>
